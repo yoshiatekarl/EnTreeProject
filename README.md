@@ -161,5 +161,8 @@ EnTreeProject/
 - Account lockout after repeated failed login attempts is intentionally excluded (documented as future work).
 
 ## Team
-CHIU, APRIL ABEGAIL B. · ESPIRITU, JOSIAH · MAGALONA, KYLE ANTHONY T. · MAMAUAG, KARL DAVID M.
-De La Salle–College of Saint Benilde — INFODBM Final Project
+
+- **April Abegail B. Chiu** -> https://github.com/abbychiu7/abbychiu7
+- **Kyle Anthony T. Magalona** -> https://github.com/Anthz03/Anthz03.git
+- **Josiah Espiritu**
+- **Karl David Mamauag**
